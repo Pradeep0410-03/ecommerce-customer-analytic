@@ -23,6 +23,8 @@ This comprehensive e-commerce customer analytics project transforms raw transact
 
 ### **Programming Languages**
 - ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+- ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### **Data Science & Machine Learning**
 - **Pandas** - Data manipulation and analysis
@@ -33,8 +35,10 @@ This comprehensive e-commerce customer analytics project transforms raw transact
 - **K-Means Clustering** - Customer segmentation
 - **RFM Analysis** - Customer behavior quantification
 
-### **Data Visualization**
+### **Data Visualization & Frontend**
 - **Streamlit** - Interactive web applications
+- **HTML5** - Dashboard structure and layout
+- **CSS3** - Custom styling and responsive design
 - **Plotly** - Interactive visualizations
 - **Matplotlib** - Static plotting
 - **Seaborn** - Statistical data visualization
@@ -114,6 +118,7 @@ ECOMMERCE-CUSTOMER-ANALYTIC/
 
 ### **Phase 4: Interactive Dashboard Development**
 - **Framework**: Streamlit
+- **Frontend Technologies**: HTML5, CSS3 for custom styling
 - **Visualizations**: Plotly interactive charts
 - **Features**:
   - Real-time KPI monitoring
@@ -121,6 +126,7 @@ ECOMMERCE-CUSTOMER-ANALYTIC/
   - Revenue trend analysis
   - Predictive insights display
   - Interactive filtering capabilities
+  - Responsive design with custom CSS
 
 ---
 
@@ -210,8 +216,10 @@ This project demonstrates proficiency in:
 - Virtual environment management
 - Documentation and reporting
 
-### **Data Visualization**
+### **Data Visualization & Frontend Development**
 - Interactive dashboard development
+- HTML5 structure and semantics
+- CSS3 styling and responsive design
 - Statistical visualization
 - Business reporting
 - User experience design
@@ -243,18 +251,13 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 **Pradeep Tiwari** - [tiwaripradeep9575@gmail.com](mailto:tiwaripradeep9575@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradeep-tiwari-84a735230/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pradeep0410-03)
 
 **Project Link**: [https://github.com/yourusername/ecommerce-customer-analytic](https://github.com/yourusername/ecommerce-customer-analytic)
 
 ---
 
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## 🙏 Acknowledgments
 
